@@ -1,0 +1,27 @@
+{
+  "font_regular": "Kurland-Regular.otf",
+  "font_bold": "",
+  "font_italic": "",
+  "font_bold_italic": "",
+  "font_size": 25,
+  "heading_scale": 1.25,
+  "tracking": 50,
+  "line_spacing": 18,
+  "paragraph_spacing": 28,
+  "margin_left": 72,
+  "margin_right": 72,
+  "margin_top": 120,
+  "margin_bottom": 110,
+  "palette": "pastel",
+  "seed": 1207,
+  "width": 750,
+  "height": 1280,
+  "bullet_indent": 42,
+  "bullet_gap": 16,
+  "image_gap": 24,
+  "text_color": [
+    24,
+    24,
+    24
+  ]
+}
